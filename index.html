@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ebook 27 Receitas + Desafio 30 Dias | Lia Leve</title>
+<meta name="description" content="27 receitas leves, gostosas e práticas + Desafio de 30 dias para comer melhor sem sofrimento. Por apenas R$ 19,90." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#5a7d4e;
+    --verde-escuro:#3d5a32;
+    --creme:#f8f3ec;
+    --rosa:#e8a5a0;
+    --texto:#2d2d2d;
+    --cinza:#666;
+    --cta:#d96c4f;
+    --cta-hover:#c25a3f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.2;color:var(--verde-escuro)}
+  .container{max-width:780px;margin:0 auto;padding:0 20px}
+  section{padding:60px 0}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,#fdf6ec 0%,#f0e4d3 100%);text-align:center;padding:70px 0 60px}
+  .hero h1{font-size:42px;margin-bottom:20px;color:var(--verde-escuro)}
+  .hero h1 span{color:var(--cta)}
+  .hero .sub{font-size:19px;color:var(--cinza);max-width:640px;margin:0 auto 35px}
+  .badge{display:inline-block;background:var(--rosa);color:#fff;padding:6px 18px;border-radius:50px;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:20px}
+
+  /* CTA */
+  .cta{display:inline-block;background:var(--cta);color:#fff;padding:20px 40px;border-radius:50px;text-decoration:none;font-weight:700;font-size:18px;box-shadow:0 8px 24px rgba(217,108,79,.35);transition:.3s;border:none;cursor:pointer;text-align:center;max-width:100%}
+  .cta:hover{background:var(--cta-hover);transform:translateY(-2px);box-shadow:0 12px 28px rgba(217,108,79,.45)}
+  .cta-info{display:block;margin-top:12px;font-size:13px;color:var(--cinza)}
+
+  /* Lead */
+  .lead{background:#fff}
+  .lead h2{font-size:32px;margin-bottom:25px;text-align:center}
+  .lead p{margin-bottom:18px;font-size:18px}
+  .lead .destaque{font-weight:700;color:var(--verde-escuro);font-size:20px;text-align:center;margin-top:30px}
+
+  /* Problema */
+  .problema{background:var(--creme)}
+  .problema h2{font-size:30px;margin-bottom:25px;text-align:center}
+  .problema ul{list-style:none;margin:25px 0}
+  .problema li{padding:12px 0 12px 35px;position:relative;font-size:17px}
+  .problema li::before{content:"✗";position:absolute;left:0;color:var(--cta);font-weight:700;font-size:20px}
+
+  /* Solução */
+  .solucao{background:linear-gradient(135deg,#e8efe2 0%,#d4e0cb 100%);text-align:center}
+  .solucao h2{font-size:36px;margin-bottom:20px}
+  .solucao h3{font-size:22px;margin-bottom:25px;color:var(--cta)}
+  .solucao p{font-size:18px;margin-bottom:18px;max-width:640px;margin-left:auto;margin-right:auto}
+  .solucao .cta{margin-top:30px}
+
+  /* Benefícios */
+  .beneficios{background:#fff}
+  .beneficios h2{font-size:32px;margin-bottom:35px;text-align:center}
+  .beneficios ul{list-style:none}
+  .beneficios li{padding:15px 0 15px 40px;position:relative;font-size:17px;border-bottom:1px solid #f0e4d3}
+  .beneficios li::before{content:"✓";position:absolute;left:0;top:13px;color:var(--verde);font-weight:700;font-size:22px;background:#e8efe2;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .beneficios li strong{color:var(--verde-escuro)}
+
+  /* O que tem dentro */
+  .conteudo{background:var(--creme)}
+  .conteudo h2{font-size:32px;margin-bottom:35px;text-align:center}
+  .conteudo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .conteudo-card{background:#fff;padding:25px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .conteudo-card .icone{font-size:32px;margin-bottom:12px;display:block}
+  .conteudo-card h4{font-family:'Playfair Display',serif;color:var(--verde-escuro);font-size:19px;margin-bottom:8px}
+  .conteudo-card p{font-size:15px;color:var(--cinza)}
+
+  /* Objeções */
+  .objecoes{background:#fff}
+  .objecoes h2{font-size:30px;margin-bottom:35px;text-align:center}
+  .obj-item{margin-bottom:25px;padding:20px;background:var(--creme);border-left:4px solid var(--cta);border-radius:8px}
+  .obj-item .pergunta{font-weight:700;color:var(--verde-escuro);margin-bottom:8px;font-size:17px}
+  .obj-item .resposta{font-size:16px}
+
+  /* Oferta */
+  .oferta{background:linear-gradient(135deg,var(--verde-escuro) 0%,var(--verde) 100%);color:#fff;text-align:center}
+  .oferta h2,.oferta h3{color:#fff}
+  .oferta h2{font-size:34px;margin-bottom:20px}
+  .oferta p{font-size:17px;margin-bottom:15px;opacity:.95}
+  .preco-box{background:rgba(255,255,255,.1);padding:35px 25px;border-radius:18px;margin:30px 0;border:2px dashed rgba(255,255,255,.4)}
+  .preco-velho{text-decoration:line-through;opacity:.7;font-size:20px}
+  .preco-novo{font-size:64px;font-family:'Playfair Display',serif;font-weight:900;color:#ffe4a3;margin:10px 0;line-height:1}
+  .preco-novo small{font-size:28px}
+  .preco-info{font-size:15px;opacity:.9}
+  .oferta .cta{background:#ffe4a3;color:var(--verde-escuro);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .oferta .cta:hover{background:#ffd47a}
+  .selos{margin-top:20px;font-size:14px;opacity:.9}
+
+  /* Garantia */
+  .garantia{background:var(--creme);text-align:center}
+  .garantia-box{background:#fff;padding:40px 30px;border-radius:18px;max-width:640px;margin:0 auto;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+  .garantia .selo{font-size:60px;margin-bottom:15px}
+  .garantia h2{font-size:28px;margin-bottom:15px}
+  .garantia p{font-size:17px}
+
+  /* FAQ */
+  .faq{background:#fff}
+  .faq h2{font-size:32px;margin-bottom:35px;text-align:center}
+  details{background:var(--creme);padding:18px 22px;border-radius:10px;margin-bottom:12px;cursor:pointer}
+  details summary{font-weight:600;color:var(--verde-escuro);font-size:17px;list-style:none;position:relative;padding-right:30px}
+  details summary::after{content:"+";position:absolute;right:0;top:-2px;font-size:24px;color:var(--cta);font-weight:700}
+  details[open] summary::after{content:"−"}
+  details p{margin-top:12px;font-size:16px;color:var(--texto)}
+
+  /* Encerramento */
+  .fim{background:linear-gradient(135deg,#fdf6ec 0%,#f0e4d3 100%);text-align:center}
+  .fim h2{font-size:36px;margin-bottom:20px}
+  .fim p{font-size:18px;margin-bottom:18px;max-width:600px;margin-left:auto;margin-right:auto}
+  .fim .pergunta-final{font-size:22px;font-weight:700;color:var(--verde-escuro);margin:30px 0;font-family:'Playfair Display',serif}
+  .fim .cta{font-size:20px;padding:24px 48px}
+
+  /* Footer */
+  footer{background:var(--verde-escuro);color:#fff;text-align:center;padding:30px 20px;font-size:14px}
+  footer a{color:#ffe4a3;text-decoration:none}
+
+  @media(max-width:640px){
+    .hero h1{font-size:30px}
+    .hero .sub{font-size:17px}
+    section{padding:45px 0}
+    h2{font-size:26px !important}
+    .preco-novo{font-size:48px}
+    .cta{padding:18px 28px;font-size:16px;width:100%}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="badge">🌿 Lia Leve Receitas</span>
+    <h1>Coma mais leve por <span>30 dias</span> com 27 receitas simples, gostosas e prontas em minutos</h1>
+    <p class="sub">Sem dieta. Sem sofrimento. Sem comer sempre a mesma coisa.</p>
+    <a href="#oferta" class="cta">QUERO MINHAS 27 RECEITAS POR R$ 19,90</a>
+    <span class="cta-info">🔒 Acesso imediato • Garantia de 7 dias</span>
+  </div>
+</section>
+
+<!-- LEAD -->
+<section class="lead">
+  <div class="container">
+    <h2>Você abre a geladeira… e fecha.</h2>
+    <p>Abre o armário… e fecha de novo.</p>
+    <p>No fim, acaba pedindo o de sempre, comendo o de sempre, sentindo o de sempre: aquela sensação chata de que <em>“amanhã eu começo”</em>.</p>
+    <p>Não é que você não queira se cuidar. Você quer. Você pensa nisso todo dia.</p>
+    <p>Mas entre o trabalho, a casa, os filhos, a correria — pensar no que comer vira mais um peso. E quando bate a fome, ganha quem é mais rápido: o delivery, o pão, o que estiver na mão.</p>
+    <p>Aí vem a culpa. A promessa de segunda-feira. E o ciclo recomeça.</p>
+    <p class="destaque">A boa notícia? O problema nunca foi você.</p>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="problema">
+  <div class="container">
+    <h2>A verdade é que ninguém aguenta:</h2>
+    <ul>
+      <li>Comer frango com batata doce todo santo dia.</li>
+      <li>Passar horas no Pinterest e não achar nada que caiba na sua rotina.</li>
+      <li>Comprar 15 ingredientes esquisitos pra uma receita que ninguém come.</li>
+      <li>Começar segunda animada e desistir na quarta porque a comida é sem graça.</li>
+      <li>Sentir culpa toda vez que come algo "fora da linha".</li>
+    </ul>
+    <p style="text-align:center;font-size:19px;font-weight:600;color:var(--verde-escuro);margin-top:25px">Não é falta de força de vontade.<br>É falta de <em>opção fácil, gostosa e prática</em> na hora que bate a fome.</p>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section class="solucao">
+  <div class="container">
+    <span class="badge" style="background:var(--verde-escuro)">A SOLUÇÃO</span>
+    <h2>Ebook 27 Receitas<br>+ Desafio 30 Dias</h2>
+    <h3>Comida leve, gostosa e prática — feita pra rotina real</h3>
+    <p>Um material direto ao ponto, pra mulher que quer comer melhor <strong>sem virar a vida do avesso.</strong></p>
+    <p>São <strong>27 receitas leves, gostosas e fáceis</strong> — daquelas que você bate o olho e fala "isso eu consigo fazer hoje".</p>
+    <p>E mais: um <strong>desafio guiado de 30 dias</strong> pra te ajudar a criar constância, sair do "começo e paro" e finalmente sentir o corpo mais leve.</p>
+    <a href="#oferta" class="cta">QUERO COMEÇAR O DESAFIO</a>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios">
+  <div class="container">
+    <h2>O que muda na sua rotina</h2>
+    <ul>
+      <li><strong>Pare de pensar "o que vou comer hoje?"</strong> — você abre o ebook e já tem ideia pronta.</li>
+      <li><strong>Coma gostoso sem culpa</strong> — receitas leves que não parecem leves.</li>
+      <li><strong>Saia da mesmice</strong> — variedade pra não enjoar na segunda semana.</li>
+      <li><strong>Crie constância de verdade</strong> — o desafio de 30 dias te segura nos dias difíceis.</li>
+      <li><strong>Cozinhe rápido</strong> — preparos simples, sem ingrediente caro nem técnica de chef.</li>
+      <li><strong>Sinta o corpo mais leve</strong> — menos inchaço, mais disposição, mais controle.</li>
+      <li><strong>Comece hoje, não na segunda</strong> — sem precisar reorganizar a vida inteira.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTEÚDO -->
+<section class="conteudo">
+  <div class="container">
+    <h2>O que você vai encontrar dentro</h2>
+    <div class="conteudo-grid">
+      <div class="conteudo-card"><span class="icone">📘</span><h4>27 Receitas Práticas</h4><p>Café, almoço, jantar, lanches e doces fit que matam a vontade.</p></div>
+      <div class="conteudo-card"><span class="icone">📅</span><h4>Desafio de 30 Dias</h4><p>Um caminho dia a dia pra você manter o ritmo sem se perder.</p></div>
+      <div class="conteudo-card"><span class="icone">🛒</span><h4>Ideias pro Dia a Dia</h4><p>Sugestões que cabem na rotina real (não na rotina de influencer).</p></div>
+      <div class="conteudo-card"><span class="icone">🍽️</span><h4>Refeições Equilibradas</h4><p>Combinações que saciam de verdade, sem fome às 15h.</p></div>
+      <div class="conteudo-card"><span class="icone">✨</span><h4>Sair da Mesmice</h4><p>Variações simples pra cada dia ser diferente do outro.</p></div>
+      <div class="conteudo-card"><span class="icone">📱</span><h4>Acesso 100% Digital</h4><p>Abre no celular, tablet ou computador, na hora que bater a fome.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJEÇÕES -->
+<section class="objecoes">
+  <div class="container">
+    <h2>"Será que é pra mim?"</h2>
+    <div class="obj-item"><div class="pergunta">"Não tenho tempo pra cozinhar."</div><div class="resposta">A maioria das receitas fica pronta em menos tempo do que um delivery demora pra chegar. Foi pensado pra mulher ocupada.</div></div>
+    <div class="obj-item"><div class="pergunta">"Receita saudável é sem graça."</div><div class="resposta">Esquece aquela ideia de salada triste. São receitas gostosas de verdade — a família come junto sem nem perceber que é "fit".</div></div>
+    <div class="obj-item"><div class="pergunta">"Eu começo e paro."</div><div class="resposta">Por isso o desafio de 30 dias existe. Ele te dá direção e leveza pra não depender só da motivação.</div></div>
+    <div class="obj-item"><div class="pergunta">"Não sei cozinhar muito bem."</div><div class="resposta">Se você sabe ligar o fogão, você consegue. Tudo em passo a passo simples.</div></div>
+    <div class="obj-item"><div class="pergunta">"Não quero gastar com ingredientes caros."</div><div class="resposta">Ingredientes acessíveis, do mercado da esquina. Nada de farinha importada nem superfood caro.</div></div>
+    <div class="obj-item"><div class="pergunta">"Já tentei dieta e não consegui."</div><div class="resposta">Ainda bem que isso aqui <strong>não é dieta.</strong> É um jeito mais leve de comer no dia a dia.</div></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="container">
+    <h2>Pensa comigo:</h2>
+    <p>Uma refeição num restaurante fit custa entre R$ 35 e R$ 60.</p>
+    <p>Um delivery "rápido" no fim de semana: fácil R$ 40.</p>
+    <p style="margin-top:20px;font-size:20px;font-weight:600">Agora imagina ter <strong>27 receitas + 30 dias de plano</strong> resolvendo sua alimentação inteira…</p>
+
+    <div class="preco-box">
+      <div class="preco-velho">De R$ 67,00</div>
+      <div style="font-size:17px;margin-top:10px">Por apenas</div>
+      <div class="preco-novo"><small>R$</small> 19,90</div>
+      <div class="preco-info">Pagamento único • Acesso imediato • Sem mensalidade</div>
+    </div>
+
+    <a href="#" class="cta" id="btn-comprar">GARANTIR MEU EBOOK POR R$ 19,90</a>
+    <div class="selos">🔒 Compra 100% segura • 📲 Acesso na hora • 💳 Pix ou cartão</div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia">
+  <div class="container">
+    <div class="garantia-box">
+      <div class="selo">🛡️</div>
+      <h2>Garantia de 7 dias. Risco zero.</h2>
+      <p>Você compra hoje, acessa tudo na hora e tem <strong>7 dias</strong> pra explorar o ebook e o desafio com calma.</p>
+      <p style="margin-top:15px">Se sentir que não é pra você, é só me mandar uma mensagem. Devolvo seu dinheirinho sem pergunta nenhuma.</p>
+      <p style="margin-top:15px;font-weight:600;color:var(--verde-escuro)">O risco é todo meu. A leveza é toda sua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <h2>Perguntas Frequentes</h2>
+    <details><summary>Como vou receber o ebook?</summary><p>Assim que o pagamento for aprovado, você recebe o acesso no seu e-mail em poucos minutos. É tudo digital — abre no celular, tablet ou computador.</p></details>
+    <details><summary>Serve pra quem não sabe cozinhar?</summary><p>Serve sim. As receitas foram pensadas pra serem simples, com passo a passo explicadinho. Se você sabe ligar o fogão, você consegue.</p></details>
+    <details><summary>As receitas são difíceis?</summary><p>Nenhuma. Tudo prático, com ingredientes do mercado comum e preparos rápidos.</p></details>
+    <details><summary>Preciso fazer dieta junto?</summary><p>Não. O ebook não é dieta. É um jeito mais leve e gostoso de comer no dia a dia, sem proibição.</p></details>
+    <details><summary>Por quanto tempo terei acesso?</summary><p>O acesso é vitalício. Você compra uma vez e consulta sempre que quiser.</p></details>
+    <details><summary>O pagamento é seguro?</summary><p>Sim. Processado por plataforma segura com criptografia. Você pode pagar com Pix ou cartão de crédito.</p></details>
+  </div>
+</section>
+
+<!-- ENCERRAMENTO -->
+<section class="fim">
+  <div class="container">
+    <h2>Você não precisa esperar segunda-feira.</h2>
+    <p>Não precisa de uma dieta radical. Não precisa de academia, de balança, de mudar tudo de uma vez.</p>
+    <p>Você só precisa de <strong>um caminho simples</strong> pra dar o primeiro passo hoje.</p>
+    <p style="margin-top:25px">27 receitas na mão.<br>30 dias pra criar constância.<br>Uma rotina mais leve, mais gostosa e mais sua.</p>
+    <div class="pergunta-final">Daqui a 30 dias, você quer estar onde?</div>
+    <a href="#oferta" class="cta">QUERO COMEÇAR AGORA POR R$ 19,90</a>
+    <div style="margin-top:20px;font-size:14px;color:var(--cinza)">🔒 Compra segura • 📲 Acesso imediato • ✅ Garantia de 7 dias</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Lia Leve Receitas • Inspirado no universo <a href="https://instagram.com/lialeve.receitas" target="_blank">@lialeve.receitas</a></p>
+  <p style="margin-top:8px;opacity:.7">Comida fácil, gostosa e sem sofrimento.</p>
+</footer>
+
+</body>
+</html>
